@@ -68,4 +68,4 @@ https://github.com/banpie/banpie-skill-self-media-positioning/tree/main/banpie-s
 
 这是供个人或企业独立安装使用的公开技能，不需要作者的私人知识库、履历、客户记录或登录状态。技能核心不依赖额外密钥和其他技能，联网与文件能力由宿主提供；无联网能力时仍可给出标明证据缺口的初步方案。
 
-本仓库是独立分发入口，技能源码从半撇技能母仓库同步。版本见 [版本文件](VERSION)，采用 [MIT 许可](LICENSE)。
+本仓库是独立分发入口，技能源码从半撇技能母仓库同步。版本见 [版本文件](VERSION)，采用 [MITNC-1.0（MIT + No Claude）许可](LICENSE)。
